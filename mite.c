@@ -213,7 +213,7 @@ int main(int argc __attribute__((unused)), const char* argv[])
 		flush_out();
 	}
 
-	printf("Done: %u test cases (%u failed) in %fs.\n", count, num_failures, time_since(start));
+	printf("done: %u test cases (%u failed) in %fs.\n", count, num_failures, time_since(start));
 	flush_out();
 
 	return num_failures > 0;
